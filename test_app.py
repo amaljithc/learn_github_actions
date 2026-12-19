@@ -1,6 +1,6 @@
 import pytest
 
-from src.calculator import add, subtract, multiply, divide
+from app import add, subtract, multiply, divide
 
 
 def test_add():
